@@ -1,0 +1,95 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<section class="calculator-section">
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <!-- <span>PLAN YOUR HOME PURCHASE</span> -->
+            <h2>Home Affordability Calculator</h2>
+            <p>Find out how much home loan you may be able to afford.</p>
+        </div>
+
+        <div class="calculator-box">
+            <div class="row g-4 align-items-center">
+
+                <!-- Calculator Inputs -->
+                <div class="col-lg-7">
+                    <div class="calculator-form">
+
+                        <div class="mb-4">
+                            <label for="monthlyIncome">Monthly Income (₹)</label>
+                            <input type="number" id="monthlyIncome" class="form-control"
+                                placeholder="Enter monthly income">
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="monthlyExpenses">Monthly Expenses (₹)</label>
+                            <input type="number" id="monthlyExpenses" class="form-control"
+                                placeholder="Enter monthly expenses">
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="existingLoans">Existing Monthly Loan Payments (₹)</label>
+                            <input type="number" id="existingLoans" class="form-control"
+                                placeholder="Enter existing loan payments">
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="affInterestRate">Annual Interest Rate (%)</label>
+                            <input type="number" id="affInterestRate" class="form-control"
+                            placeholder="Enter annual intrest rate">
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="affLoanTerm">Loan Term (Years)</label>
+                            <input type="number" id="affLoanTerm" class="form-control"
+                            placeholder="Enter loan term">
+                        </div>
+
+                        <button type="button" class="btn calculate-btn">
+                            Calculate Affordability
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- Calculator Result -->
+                <div class="col-lg-5 d-flex justify-content-center align-items-center">
+                    <div class="calculator-result">
+
+                        <div class="result-icon">
+                            <i class="bi bi-house-check"></i>
+                        </div>
+
+                        <h4>Estimated Affordable Loan Amount</h4>
+
+                        <h2>₹ <span id="affordableAmount">0</span></h2>
+
+                        <p>Based on your income and monthly expenses.</p>
+
+                        <hr>
+
+                        <h6>Available Monthly EMI</h6>
+                        <h4>₹ <span id="availableEMI">0</span></h4>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</section>
+
+{% block extra_js %}
+<script src="{% static 'core/js/script.js' %}"></script>
+{% endblock %}
+
+{% endblock %}

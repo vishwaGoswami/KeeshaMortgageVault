@@ -1,0 +1,157 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- About Introduction Section -->
+<section class="about-intro-section">
+    <div class="container">
+        <div class="about-intro-wrapper">
+
+            <div class="about-intro-image">
+                <img src="{% static 'core/images/about-mortgage.jpg' %}"
+                     alt="Mortgage advisor helping a customer">
+            </div>
+
+            <div class="about-intro-content">
+                <span>WHO WE ARE</span>
+
+                <h2>Helping You Understand Your Mortgage Journey</h2>
+
+                <p>
+                    Keesha Mortgage Vault is a mortgage advisory platform
+                    designed to make it easier for customers to explore
+                    mortgage options and understand the home financing process.
+                </p>
+
+                <p>
+                    We provide information about different mortgage options,
+                    affordability estimates and guidance to help customers
+                    make informed financial decisions.
+                </p>
+
+                <p>
+                    Our platform also helps customers connect with mortgage
+                    advisors, book consultations and organize their
+                    mortgage-related documents.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Mission and Vision Section -->
+<section class="about-purpose-section">
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <span>OUR PURPOSE</span>
+            <h2>What We Aim to Achieve</h2>
+            <p>
+                We aim to make mortgage information and advisory support
+                easier for customers to access.
+            </p>
+        </div>
+
+        <div class="about-purpose-grid">
+
+            <div class="about-purpose-card">
+                <div class="about-purpose-icon">
+                    <i class="bi bi-bullseye"></i>
+                </div>
+
+                <h3>Our Mission</h3>
+
+                <p>
+                    To simplify the mortgage journey by providing
+                    clear information, useful tools and access
+                    to mortgage advisory support.
+                </p>
+            </div>
+
+            <div class="about-purpose-card">
+                <div class="about-purpose-icon">
+                    <i class="bi bi-eye"></i>
+                </div>
+
+                <h3>Our Vision</h3>
+
+                <p>
+                    To create a convenient digital platform where
+                    customers can explore mortgage options and
+                    manage their mortgage-related activities.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- What We Offer Section -->
+<section class="about-services-section">
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <span>WHAT WE OFFER</span>
+            <h2>How Mortgage Vault Helps You</h2>
+            <p>
+                Useful resources and services to support
+                different stages of your mortgage journey.
+            </p>
+        </div>
+
+        <div class="about-services-grid">
+
+            <div class="about-service-card">
+                <i class="bi bi-house-door"></i>
+                <h4>Mortgage Options</h4>
+                <p>
+                    Explore different mortgage options
+                    according to your requirements.
+                </p>
+            </div>
+
+            <div class="about-service-card">
+                <i class="bi bi-calculator"></i>
+                <h4>Mortgage Calculators</h4>
+                <p>
+                    Estimate monthly payments and understand
+                    your mortgage affordability.
+                </p>
+            </div>
+
+            <div class="about-service-card">
+                <i class="bi bi-person-lines-fill"></i>
+                <h4>Advisor Consultations</h4>
+                <p>
+                    Connect with mortgage advisors to discuss
+                    your questions and requirements.
+                </p>
+            </div>
+
+            <div class="about-service-card">
+                <i class="bi bi-folder2-open"></i>
+                <h4>Document Management</h4>
+                <p>
+                    Organize and manage your mortgage-related
+                    documents through the platform.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% block extra_js %}
+<script src="{% static 'core/js/script.js' %}"></script>
+{% endblock %}
+
+{% endblock %}

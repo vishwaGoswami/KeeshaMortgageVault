@@ -1,0 +1,159 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="investment-hero-section">
+    <div class="container">
+        <h1>Explore Mortgage Options for Investment Properties</h1>
+
+        <p>
+            Planning to purchase a property as an investment?
+            Understand the mortgage factors involved and explore
+            your options with guidance from Mortgage Vault.
+        </p>
+    </div>
+</section>
+
+
+<!-- Introduction Section -->
+<section class="investment-intro-section">
+    <div class="container">
+        <div class="investment-intro-wrapper">
+
+            <div class="investment-intro-image">
+                <img src="{% static 'core/images/investment-property.jpg' %}"
+                     alt="Residential investment property">
+            </div>
+
+            <div class="investment-intro-content">
+                <span>PROPERTY INVESTMENT</span>
+
+                <h2>Understand Your Investment Property Mortgage</h2>
+
+                <p>
+                    An investment property mortgage is used to finance
+                    a property that is purchased to generate rental income
+                    or for potential long-term value growth.
+                </p>
+
+                <p>
+                    These mortgages may have different requirements
+                    compared to mortgages for a primary residence.
+                    Understanding the costs, repayment terms and lender
+                    requirements is important before making a decision.
+                </p>
+
+                <p>
+                    Mortgage Vault helps you explore mortgage information
+                    and connect with advisors for guidance.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Important Factors Section -->
+<section class="investment-factors-section">
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <span>PLAN YOUR PROPERTY INVESTMENT</span>
+            <h2>Important Factors to Consider</h2>
+            <p>
+                Review these factors before considering a mortgage
+                for an investment property.
+            </p>
+        </div>
+
+        <div class="investment-factors-grid">
+
+            <div class="investment-factor-card">
+                <i class="bi bi-cash-stack"></i>
+                <h4>Investment Budget</h4>
+                <p>
+                    Estimate the amount you can invest
+                    without putting pressure on your finances.
+                </p>
+            </div>
+
+            <div class="investment-factor-card">
+                <i class="bi bi-piggy-bank"></i>
+                <h4>Down Payment</h4>
+                <p>
+                    Understand the initial amount required
+                    to purchase the investment property.
+                </p>
+            </div>
+
+            <div class="investment-factor-card">
+                <i class="bi bi-house-check"></i>
+                <h4>Rental Income</h4>
+                <p>
+                    Consider the possible rental income
+                    and expected property expenses.
+                </p>
+            </div>
+
+            <div class="investment-factor-card">
+                <i class="bi bi-percent"></i>
+                <h4>Interest Rates</h4>
+                <p>
+                    Compare available interest rates
+                    and understand their impact on repayments.
+                </p>
+            </div>
+
+            <div class="investment-factor-card">
+                <i class="bi bi-calendar-check"></i>
+                <h4>Loan Tenure</h4>
+                <p>
+                    Review repayment periods and their
+                    effect on your monthly instalments.
+                </p>
+            </div>
+
+            <div class="investment-factor-card">
+                <i class="bi bi-graph-up-arrow"></i>
+                <h4>Property Value</h4>
+                <p>
+                    Consider the property's location,
+                    market conditions and potential value changes.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="investment-cta-section">
+    <div class="container">
+        <h2>Planning to Invest in a Property?</h2>
+
+        <p>
+            Explore mortgage information and connect with an advisor
+            to understand your available options.
+        </p>
+
+        <a href="{% url 'consultation' %}" class="btn investment-cta-btn">
+            Book a Consultation
+            <i class="bi bi-arrow-right"></i>
+        </a>
+    </div>
+</section>
+
+{% block extra_js %}
+<script src="{% static 'core/js/script.js' %}"></script>
+{% endblock %}
+
+
+{% endblock %}

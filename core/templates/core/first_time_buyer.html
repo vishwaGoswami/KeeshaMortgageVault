@@ -1,0 +1,151 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="buyer-hero-section">
+    <div class="container">
+        <h1>Your First Home Starts Here</h1>
+
+        <p>
+            Buying your first home is an exciting step.
+            Mortgage Vault helps you understand mortgage options
+            and prepare for your home-buying journey.
+        </p>
+
+    </div>
+</section>
+
+
+<!-- Introduction Section -->
+<section class="buyer-intro-section">
+    <div class="container">
+        <div class="buyer-intro-wrapper">
+
+            <div class="buyer-intro-image">
+                <img src="{% static 'core/images/ft_home_buyer.jpg' %}" alt="First-time home buyers">
+            </div>
+
+            <div class="buyer-intro-content">
+                <span>START YOUR HOMEOWNERSHIP JOURNEY</span>
+
+                <h2>Buying Your First Home Made Easier</h2>
+
+                <p>
+                    Purchasing your first home involves several important
+                    financial decisions. Understanding mortgage options,
+                    planning your budget and preparing the required
+                    documents can help you make informed decisions.
+                </p>
+
+                <p>
+                    Mortgage Vault provides guidance to help you understand
+                    the mortgage process and connect with mortgage advisors.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Things to Know Section -->
+<section class="buyer-tips-section">
+    <div class="container">
+
+        <div class="section-heading text-center">
+            <span>BEFORE BUYING YOUR FIRST HOME</span>
+            <h2>Things You Should Know</h2>
+            <p>
+                Consider these important points before starting
+                your home-buying journey.
+            </p>
+        </div>
+
+        <div class="buyer-tips-grid">
+
+            <div class="buyer-tip-card">
+                <i class="bi bi-wallet2"></i>
+                <h4>Set Your Budget</h4>
+                <p>
+                    Understand how much you can comfortably
+                    spend on purchasing a home.
+                </p>
+            </div>
+
+            <div class="buyer-tip-card">
+                <i class="bi bi-piggy-bank"></i>
+                <h4>Plan Your Savings</h4>
+                <p>
+                    Prepare savings for the down payment
+                    and other home-buying expenses.
+                </p>
+            </div>
+
+            <div class="buyer-tip-card">
+                <i class="bi bi-percent"></i>
+                <h4>Understand Interest Rates</h4>
+                <p>
+                    Learn how mortgage interest rates
+                    can affect your monthly payments.
+                </p>
+            </div>
+
+            <div class="buyer-tip-card">
+                <i class="bi bi-calendar-check"></i>
+                <h4>Choose Loan Tenure</h4>
+                <p>
+                    Understand how the repayment period
+                    affects your monthly instalments.
+                </p>
+            </div>
+
+            <div class="buyer-tip-card">
+                <i class="bi bi-file-earmark-text"></i>
+                <h4>Prepare Documents</h4>
+                <p>
+                    Keep your income, identity and
+                    financial documents ready.
+                </p>
+            </div>
+
+            <div class="buyer-tip-card">
+                <i class="bi bi-clipboard-check"></i>
+                <h4>Check Eligibility</h4>
+                <p>
+                    Understand the factors lenders may
+                    consider when reviewing a mortgage application.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA Section -->
+<section class="buyer-cta-section">
+    <div class="container">
+        <h2>Need Guidance for Your First Home?</h2>
+
+        <p>
+            Connect with a mortgage advisor and take the next
+            step towards understanding your mortgage options.
+        </p>
+
+        <a href="{% url 'consultation' %}" class="btn buyer-cta-btn">
+            Book a Consultation
+            <i class="bi bi-arrow-right"></i>
+        </a>
+    </div>
+</section>
+
+{% block extra_js %}
+<script src="{% static 'core/js/script.js' %}"></script>
+{% endblock %}
+
+{% endblock %}

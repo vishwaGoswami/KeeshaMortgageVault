@@ -1,0 +1,268 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- Home Purchase Hero Section -->
+<section class="purchase-hero-section">
+
+    <div class="container">
+
+        <div class="purchase-hero-content">
+
+            <span class="purchase-tag">HOME PURCHASE MORTGAGE</span>
+
+            <h1>
+                Make Your Dream
+                <span>Home a Reality</span>
+            </h1>
+
+            <p>
+                Planning to purchase a home? Understand your mortgage
+                options, explore affordability and get expert guidance
+                throughout your home-buying journey.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Introduction Section -->
+<section class="purchase-intro-section">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <div class="purchase-intro-image">
+                    <img src="{% static 'core/images/home-purchase.jpg' %}"
+                         alt="Family planning to purchase a home">
+                </div>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="purchase-intro-content">
+
+                    <span>UNDERSTANDING HOME PURCHASE</span>
+
+                    <h2>What Is a Home Purchase Mortgage?</h2>
+
+                    <p>
+                        A home purchase mortgage is a loan that a
+                        borrower obtains from a bank or financial
+                        institution to purchase a property.
+                    </p>
+
+                    <p>
+                        Keesha Mortgage Vault helps customers understand
+                        different mortgage options, estimate their
+                        affordability and connect with mortgage
+                        advisors for guidance.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Important Considerations Section -->
+<section class="purchase-features-section">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+
+            <span>BEFORE PURCHASING A HOME</span>
+
+            <h2>Things to Consider</h2>
+
+            <p>
+                Understanding these important factors can help
+                you prepare for your home purchase journey.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- Budget Planning -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="purchase-feature-card">
+
+                    <div class="purchase-feature-icon">
+                        <i class="bi bi-wallet2"></i>
+                    </div>
+
+                    <h4>Budget Planning</h4>
+
+                    <p>
+                        Understand your income, expenses and
+                        available budget before choosing a property.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Down Payment -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="purchase-feature-card">
+
+                    <div class="purchase-feature-icon">
+                        <i class="bi bi-piggy-bank"></i>
+                    </div>
+
+                    <h4>Down Payment</h4>
+
+                    <p>
+                        Learn about the initial amount you may
+                        need to contribute towards purchasing a home.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Interest Rate -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="purchase-feature-card">
+
+                    <div class="purchase-feature-icon">
+                        <i class="bi bi-percent"></i>
+                    </div>
+
+                    <h4>Interest Rates</h4>
+
+                    <p>
+                        Understand how interest rates can affect
+                        your monthly mortgage payments.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Loan Tenure -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="purchase-feature-card">
+
+                    <div class="purchase-feature-icon">
+                        <i class="bi bi-calendar-check"></i>
+                    </div>
+
+                    <h4>Loan Tenure</h4>
+
+                    <p>
+                        Learn how the repayment period can affect
+                        your monthly payments and total interest.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Additional Costs -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="purchase-feature-card">
+
+                    <div class="purchase-feature-icon">
+                        <i class="bi bi-receipt"></i>
+                    </div>
+
+                    <h4>Additional Costs</h4>
+
+                    <p>
+                        Consider registration charges, taxes,
+                        legal fees and other property expenses.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Eligibility -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="purchase-feature-card">
+
+                    <div class="purchase-feature-icon">
+                        <i class="bi bi-file-earmark-check"></i>
+                    </div>
+
+                    <h4>Loan Eligibility</h4>
+
+                    <p>
+                        Understand the factors lenders may consider
+                        when evaluating a mortgage application.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Mortgage Guidance Section -->
+<section class="purchase-guidance-section">
+
+    <div class="container">
+
+        <div class="purchase-guidance-content text-center">
+
+            <h2>Need Guidance Before Purchasing Your Home?</h2>
+
+            <p>
+                Our Keesha mortgage advisors can help you understand
+                your options and prepare for your home-buying journey.
+            </p>
+
+            <a href="{% url 'consultation' %}" class="purchase-guidance-btn">
+                Book a Consultation
+                <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% block extra_js %}
+<script src="{% static 'core/js/script.js' %}"></script>
+{% endblock %}
+
+{% endblock %}

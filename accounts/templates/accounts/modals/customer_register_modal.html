@@ -1,0 +1,104 @@
+<!-- Customer Registration Modal -->
+<div class="modal fade" id="customerRegisterModal" tabindex="-1" aria-labelledby="customerRegisterLabel"
+    aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content auth-modal">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title" id="customerRegisterLabel">
+                    Create Customer Account
+                </h5>
+
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="modal-body">
+
+                <p class="auth-subtitle">
+                    Register with Keesha Mortgage Vault and start your mortgage journey.
+                </p>
+
+                <form>
+
+                    <div class="row">
+
+                        <div class="col-md-6 mb-3">
+                            <label for="registerFName" class="form-label">
+                                First Name
+                            </label>
+
+                            <input type="text" id="registerFName" class="form-control"
+                                placeholder="Enter your first name">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="registerLName" class="form-label">
+                                Last Name
+                            </label>
+
+                            <input type="text" id="registerLName" class="form-control"
+                                placeholder="Enter your last name">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="registerEmail" class="form-label">
+                                Email Address
+                            </label>
+
+                            <input type="email" id="registerEmail" class="form-control" placeholder="Enter your email">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="registerPhone" class="form-label">
+                                Phone Number
+                            </label>
+
+                            <input type="tel" id="registerPhone" class="form-control"
+                                placeholder="Enter your phone number">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="registerPassword" class="form-label">
+                                Password
+                            </label>
+
+                            <input type="password" id="registerPassword" class="form-control"
+                                placeholder="Create a password">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label for="confirmPassword" class="form-label">
+                                Confirm Password
+                            </label>
+
+                            <input type="password" id="confirmPassword" class="form-control"
+                                placeholder="Confirm your password">
+                        </div>
+
+                    </div>
+
+                    <button type="button" class="btn auth-btn w-100">
+                        Create Account
+                    </button>
+
+                </form>
+
+                <p class="auth-switch-text text-center mt-3 mb-0">
+                    Already have an account?
+
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#customerLoginModal" data-bs-dismiss="modal">
+                        Login
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

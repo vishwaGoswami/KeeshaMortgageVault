@@ -1,0 +1,173 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'core/css/style.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<!-- Mortgage Options Cards Section -->
+<section class="mortgage-options-section">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+
+            <span>OUR MORTGAGE OPTIONS</span>
+
+            <h2>Explore Your Mortgage Choices</h2>
+
+            <p>
+                Learn about different mortgage types and understand
+                which options may match your financial goals.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <!-- Home Purchase -->
+            <div class="col-lg-6 col-md-6">
+
+                <div class="mortgage-option-card">
+
+                    <div class="mortgage-option-icon">
+                        <i class="bi bi-house-door"></i>
+                    </div>
+
+                    <h4>Home Purchase Mortgage</h4>
+
+                    <p>
+                        Learn about mortgage options when planning
+                        to purchase a new home or property.
+                    </p>
+
+                    <a href="{% url 'home_purchase' %}" class="mortgage-option-btn">
+                        Explore More
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Home Refinance -->
+            <div class="col-lg-6 col-md-6">
+
+                <div class="mortgage-option-card">
+
+                    <div class="mortgage-option-icon">
+                        <i class="bi bi-arrow-repeat"></i>
+                    </div>
+
+                    <h4>Home Refinance</h4>
+
+                    <p>
+                        Understand refinancing and learn about
+                        reviewing your existing mortgage terms.
+                    </p>
+
+                    <a href="{% url 'home_refinance' %}" class="mortgage-option-btn">
+                        Explore More
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- First-Time Home Buyer -->
+            <div class="col-lg-6 col-md-6">
+
+                <div class="mortgage-option-card">
+
+                    <div class="mortgage-option-icon">
+                        <i class="bi bi-key"></i>
+                    </div>
+
+                    <h4>First-Time Home Buyer</h4>
+
+                    <p>
+                        Understand the mortgage process and learn
+                        about important things to consider when
+                        buying your first home.
+                    </p>
+
+                    <a href="{% url 'first_time_buyer' %}" class="mortgage-option-btn">
+                        Explore More
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Investment Property -->
+            <div class="col-lg-6 col-md-6">
+
+                <div class="mortgage-option-card">
+
+                    <div class="mortgage-option-icon">
+                        <i class="bi bi-buildings"></i>
+                    </div>
+
+                    <h4>Investment Property Mortgage</h4>
+
+                    <p>
+                        Explore mortgage considerations when
+                        purchasing property for investment purposes.
+                    </p>
+
+                    <a href="{% url 'investment_property' %}" class="mortgage-option-btn">
+                        Explore More
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Consultation CTA Section -->
+<section class="mortgage-cta-section">
+
+    <div class="container">
+
+        <div class="mortgage-cta-content text-center">
+
+            <h2>Need Help Understanding Your Options?</h2>
+
+            <p>
+                Connect with our Keesha mortgage advisors to get guidance
+                and make informed decisions about your mortgage journey.
+            </p>
+
+            <a href="{% url 'consultation' %}" class="mortgage-cta-btn">
+                Talk to an Advisor
+                <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% block extra_js %}
+<script src="{% static 'core/js/script.js' %}"></script>
+{% endblock %}
+
+
+{% endblock %}

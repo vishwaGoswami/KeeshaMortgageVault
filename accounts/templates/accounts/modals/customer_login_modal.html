@@ -1,0 +1,70 @@
+<!-- Customer Login Modal -->
+<div class="modal fade" id="customerLoginModal" tabindex="-1" aria-labelledby="customerLoginLabel" aria-hidden="true">
+
+    <div class="modal-dialog modal-dialog-centered">
+
+        <div class="modal-content auth-modal">
+
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h5 class="modal-title" id="customerLoginLabel">
+                    Customer Login
+                </h5>
+
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close">
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="modal-body">
+
+                <p class="auth-subtitle">
+                    Welcome back! Login to your account.
+                </p>
+
+                <form>
+
+                    <div class="mb-3">
+                        <label for="loginEmail" class="form-label">
+                            Email Address
+                        </label>
+
+                        <input type="email" id="loginEmail" class="form-control" placeholder="Enter your email">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="loginPassword" class="form-label">
+                            Password
+                        </label>
+
+                        <input type="password" id="loginPassword" class="form-control"
+                            placeholder="Enter your password">
+                    </div>
+
+                    <div class="text-end mb-3">
+                        <a href="#" class="forgot-link"  data-bs-toggle="modal"
+                        data-bs-target="#customerForgotPasswordModal">
+                            Forgot Password?
+                        </a>
+                    </div>
+
+                    <button type="button" class="btn auth-btn w-100">
+                        Login
+                    </button>
+
+                </form>
+
+                <p class="auth-switch-text text-center mt-3 mb-0">
+                    Don't have an account?
+
+                    <a href="#" data-bs-toggle="modal" data-bs-target="#customerRegisterModal" data-bs-dismiss="modal">
+                        Register Now
+                    </a>
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>

@@ -1,0 +1,2620 @@
+/* Hero Section */
+
+.hero-section {
+    padding: 30px 0;
+    background-color: #f5f8fc;
+}
+
+/* Left Content */
+
+.hero-content {
+    padding: 30px;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: #17365D;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #17365D;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+    color: #477fc2;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.hero-btn {
+    background-color: #17365D;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 5px;
+    /* width: 180px; */
+}
+
+.hero-btn:hover {
+    background-color: #274f7d;
+    color: white;
+}
+
+.hero-btn-outline {
+    border: 2px solid #17365D;
+    color: #17365D;
+    padding: 11px 22px;
+    border-radius: 5px;
+}
+
+.hero-btn-outline:hover {
+    background-color: #17365D;
+    color: white;
+}
+
+/* Right Image */
+
+.hero-image {
+    padding: 20px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+
+    .hero-content {
+        padding: 20px 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+    .hero-image img {
+        height: 400px;
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero-section {
+        padding: 35px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .hero-btn, .hero-btn-outline {
+        width: 100%;
+    }
+}
+
+
+/* Why Choose Us Section */
+.why-choose-section {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+/* Section Heading */
+.section-heading {
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.section-heading span {
+    color: #477fc2;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #17365D;
+    font-size: 38px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.section-heading p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Choose Cards */
+.choose-card {
+    height: 100%;
+    padding: 30px 22px;
+    background-color: #f5f8fc;
+    border: 1px solid #e5ebf3;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    /* cursor: pointer; */
+}
+
+.choose-card:hover {
+    transform: translateY(-8px);
+    background-color: #fff;
+    box-shadow: 0 10px 30px rgba(23, 54, 93, 0.10);
+}
+
+/* Card Icons */
+.choose-icon {
+    width: 60px;
+    height: 60px;
+    background-color: #e3edf9;
+    color: #17365D;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+/* Card Text */
+.choose-card h4 {
+    color: #17365D;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.choose-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+
+    .why-choose-section {
+        padding: 55px 0;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .section-heading {
+        margin-bottom: 35px;
+    }
+}
+
+
+/* Mortgage Services Section */
+.services-section {
+    padding: 80px 0;
+    background-color: #f5f8fc;
+}
+
+/* Service Cards */
+.service-card {
+    height: 100%;
+    padding: 30px 22px;
+    background-color: #fff;
+    border: 1px solid #e5ebf3;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(23, 54, 93, 0.10);
+}
+
+/* Service Icons */
+.service-icon {
+    width: 60px;
+    height: 60px;
+    background-color: #e3edf9;
+    color: #17365D;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+    margin-bottom: 22px;
+}
+
+/* Service Text */
+.service-card h4 {
+    color: #17365D;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* Learn More Link */
+.service-link {
+    color: #17365D;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.service-link:hover {
+    color: #477fc2;
+}
+
+.service-link i {
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.service-link:hover i {
+    transform: translateX(5px);
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+    .services-section {
+        padding: 55px 0;
+    }
+}
+
+
+
+/* Mortgage Calculator Section */
+.calculator-section {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+.calculator-box {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #f5f8fc;
+    border: 1px solid #e5ebf3;
+    border-radius: 15px;
+}
+
+/* Calculator Form */
+.calculator-form label {
+    display: block;
+    color: #17365D;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.calculator-form .form-control {
+    height: 48px;
+    border: 1px solid #d5deea;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+.calculator-form .form-control:focus {
+    border-color: #477fc2;
+    box-shadow: 0 0 0 3px rgba(71, 127, 194, 0.12);
+}
+
+/* Calculate Button */
+.calculate-btn {
+    padding: 12px 25px;
+    background-color: #17365D;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.calculate-btn:hover {
+    background-color: #477fc2;
+    color: #fff;
+}
+
+/* Result Box */
+.calculator-result {
+    height: 100%;
+    /* min-height: 300px; */
+    padding: 35px 20px;
+    background-color: #17365D;
+    color: #fff;
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.result-icon {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.calculator-result h4 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.calculator-result h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.calculator-result p {
+    color: #d5e1f0;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .calculator-section {
+        padding: 55px 0;
+    }
+
+    .calculator-box {
+        padding: 22px;
+    }
+
+    .calculator-result {
+        min-height: 250px;
+    }
+}
+
+/* About Section */
+.about-section {
+    padding: 80px 0;
+    background-color: #f5f8fc;
+}
+
+/* About Image */
+.about-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* About Content */
+.about-label {
+    color: #477fc2;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    color: #17365D;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 15px 0 20px;
+}
+
+.about-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* Learn More Button */
+.about-btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 12px 25px;
+    background-color: #17365D;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.about-btn:hover {
+    background-color: #477fc2;
+    color: #fff;
+}
+
+.about-btn i {
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.about-btn:hover i {
+    transform: translateX(5px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .about-section {
+        padding: 55px 0;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .about-content h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* CTA Section */
+.cta-section {
+    padding: 70px 20px;
+    background-color: #17365D;
+    margin: 0 40px;
+    border-radius: 12px;
+}
+
+.cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.cta-content h2 {
+    color: #fff;
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.cta-content p {
+    color: #d5e1f0;
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+/* CTA Button */
+.cta-btn {
+    display: inline-block;
+    padding: 13px 30px;
+    background-color: #fff;
+    color: #17365D;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.cta-btn:hover {
+    background-color: #477fc2;
+    color: #fff;
+}
+
+.cta-btn i {
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.cta-btn:hover i {
+    transform: translateX(5px);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .cta-section {
+        padding: 55px 20px;
+    }
+
+    .cta-content h2 {
+        font-size: 28px;
+    }
+}
+
+
+/* Contact Hero */
+.contact-hero {
+    padding: 65px 0;
+    background-color: #f5f8fc;
+}
+
+.contact-hero span {
+    color: #477fc2;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-hero h1 {
+    color: #17365D;
+    font-size: 40px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.contact-hero p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 80px 0;
+    background-color: #fff;
+}
+
+/* Contact Information */
+.contact-info {
+    height: 100%;
+    padding: 35px;
+    background-color: #17365D;
+    color: #fff;
+    border-radius: 12px;
+}
+
+.contact-info h3,
+.contact-form h3 {
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.info-description {
+    color: #d5e1f0;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 28px;
+}
+
+.contact-icon {
+    min-width: 45px;
+    height: 45px;
+    background-color: #477fc2;
+    color: #fff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.contact-item h5 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.contact-item p {
+    color: #d5e1f0;
+    font-size: 14px;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+/* Contact Form */
+.contact-form {
+    padding: 35px;
+    background-color: #f5f8fc;
+    border: 1px solid #e5ebf3;
+    border-radius: 12px;
+}
+
+.contact-form > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.contact-form label {
+    color: #17365D;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.contact-form .form-control {
+    padding: 12px;
+    border: 1px solid #d5deea;
+    border-radius: 7px;
+    box-shadow: none;
+}
+
+.contact-form .form-control:focus {
+    border-color: #477fc2;
+    box-shadow: 0 0 0 3px rgba(71, 127, 194, 0.12);
+}
+
+/* Submit Button */
+.contact-btn {
+    padding: 12px 25px;
+    background-color: #17365D;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #477fc2;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    .contact-section {
+        padding: 50px 0;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 25px 20px;
+    }
+
+    .contact-hero h1 {
+        font-size: 32px;
+    }
+}
+
+/* EMI Calculator */
+
+.emi-section {
+    background: #f5f8fc;
+    padding: 70px 0;
+    min-height: 75vh;
+}
+
+.emi-heading {
+    margin-bottom: 45px;
+}
+
+.emi-heading h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.emi-heading p {
+    color: #777;
+    margin-top: 10px;
+}
+
+/* Main Calculator Box */
+
+.emi-wrapper {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    max-width: 950px;
+    margin: auto;
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(23, 54, 93, 0.10);
+}
+
+/* Input Section */
+
+.emi-form {
+    padding: 40px;
+}
+
+.emi-form h4 {
+    color: #17365D;
+    font-weight: 700;
+}
+
+.form-subtitle {
+    color: #888;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.emi-input-group {
+    margin-bottom: 23px;
+}
+
+.emi-input-group label {
+    display: block;
+    color: #17365D;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.emi-input-group .form-control,
+.emi-input-group .input-group-text {
+    padding: 12px;
+    border-color: #dce3ec;
+}
+
+.emi-input-group .form-control:focus {
+    box-shadow: none;
+    border-color: #477fc2;
+}
+
+.emi-input-group .input-group-text {
+    background: #f1f5fa;
+    color: #17365D;
+    font-weight: 600;
+}
+
+/* Calculate Button */
+
+.emi-btn {
+    background: #17365D;
+    color: white;
+    width: 100%;
+    padding: 13px;
+    font-weight: 600;
+    border-radius: 6px;
+    margin-top: 8px;
+    transition: 0.3s;
+}
+
+.emi-btn:hover {
+    background: #477fc2;
+    color: white;
+}
+
+/* Result Section */
+
+.emi-result-panel {
+    background: #17365D;
+    color: white;
+    padding: 45px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.result-icon {
+    font-size: 35px;
+    margin-bottom: 20px;
+    color: #a9cafa;
+}
+
+.emi-result-panel h4 {
+    font-weight: 600;
+}
+
+.emi-result-panel p {
+    color: #c4d1e2;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.emi-result-panel h2 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-top: 20px;
+    overflow-wrap: anywhere;
+}
+
+.result-divider {
+    height: 1px;
+    background: rgba(255,255,255,0.25);
+    margin: 30px 0;
+}
+
+.result-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #d2deed;
+    font-size: 13px;
+    text-align: left;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+
+@media (max-width: 767px) {
+
+    .emi-section {
+        padding: 45px 15px;
+    }
+
+    .emi-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .emi-form {
+        padding: 25px;
+    }
+
+    .emi-result-panel {
+        padding: 35px 25px;
+    }
+
+    .emi-heading h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* Calculator Promotional Section */
+
+.calc-promo-section {
+    background: #f5f8fc;
+    padding: 70px 0;
+}
+
+.calc-promo-box {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 40px;
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(23, 54, 93, 0.08);
+}
+
+.calc-promo-tag {
+    display: inline-block;
+    color: #477fc2;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+.calc-promo-content h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 18px;
+}
+
+.calc-promo-content p {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.calc-promo-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.calc-primary-btn {
+    background: #17365D;
+    color: #fff;
+    padding: 12px 20px;
+    font-weight: 600;
+}
+
+.calc-primary-btn:hover {
+    background: #477fc2;
+    color: #fff;
+}
+
+.calc-secondary-btn {
+    border: 1px solid #17365D;
+    color: #17365D;
+    padding: 12px 20px;
+    font-weight: 600;
+}
+
+.calc-secondary-btn:hover {
+    background: #17365D;
+    color: #fff;
+}
+
+.calc-promo-image img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    .calc-promo-section {
+        padding: 45px 15px;
+    }
+
+    .calc-promo-box {
+        grid-template-columns: 1fr;
+        padding: 25px;
+        gap: 25px;
+    }
+
+    .calc-promo-content h2 {
+        font-size: 25px;
+    }
+
+    .calc-promo-image img {
+        height: 220px;
+    }
+
+    .calc-promo-buttons {
+        flex-direction: column;
+    }
+
+    .calc-promo-buttons .btn {
+        width: 100%;
+    }
+}
+
+/* =================================
+   MORTGAGE OPTIONS PAGE
+================================= */
+
+/* Mortgage Options Cards Section */
+
+.mortgage-options-section {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.mortgage-options-section .section-heading {
+    margin-bottom: 45px;
+}
+
+.mortgage-options-section .section-heading span {
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.mortgage-options-section .section-heading h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.mortgage-options-section .section-heading p {
+    color: #777;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+
+/* Individual Cards */
+
+.mortgage-option-card {
+    height: 100%;
+    background: #fff;
+    padding: 35px;
+    border: 1px solid #e3eaf2;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(23, 54, 93, 0.06);
+    transition: all 0.3s ease;
+}
+
+.mortgage-option-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 28px rgba(23, 54, 93, 0.12);
+    border-color: #477fc2;
+}
+
+
+/* Card Icons */
+
+.mortgage-option-icon {
+    width: 60px;
+    height: 60px;
+    background: #edf3fa;
+    color: #17365D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 27px;
+    margin-bottom: 22px;
+    transition: 0.3s;
+}
+
+.mortgage-option-card:hover .mortgage-option-icon {
+    background: #17365D;
+    color: #fff;
+}
+
+
+/* Card Text */
+
+.mortgage-option-card h4 {
+    color: #17365D;
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.mortgage-option-card p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+
+/* Card Button */
+
+.mortgage-option-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #477fc2;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.mortgage-option-btn i {
+    transition: transform 0.3s ease;
+}
+
+.mortgage-option-btn:hover {
+    color: #17365D;
+}
+
+.mortgage-option-btn:hover i {
+    transform: translateX(5px);
+}
+
+
+/* Consultation CTA Section */
+
+.mortgage-cta-section {
+    background: #17365D;
+    padding: 65px 20px;
+    border-radius: 12px;
+    margin: 0 30px;
+}
+
+.mortgage-cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.mortgage-cta-content h2 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.mortgage-cta-content p {
+    color: #d2deed;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.mortgage-cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: #17365D;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.mortgage-cta-btn i {
+    margin-left: 8px;
+}
+
+.mortgage-cta-btn:hover {
+    background: #477fc2;
+    color: #fff;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 767px) {
+
+    /* .mortgage-hero-section {
+        padding: 55px 15px;
+    }
+
+    .mortgage-hero-content h1 {
+        font-size: 32px;
+    } */
+
+    .mortgage-options-section {
+        padding: 55px 15px;
+    }
+
+    .mortgage-options-section .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .mortgage-option-card {
+        padding: 25px;
+    }
+
+    .mortgage-cta-section {
+        padding: 50px 15px;
+    }
+
+    .mortgage-cta-content h2 {
+        font-size: 26px;
+    }
+}
+
+
+/* =====================================
+   HOME PURCHASE MORTGAGE PAGE
+===================================== */
+
+/* Hero Section */
+
+.purchase-hero-section {
+    background: #f5f8fc;
+    padding: 65px 0;
+    text-align: center;
+}
+
+.purchase-hero-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.purchase-tag {
+    display: inline-block;
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.purchase-hero-content h1 {
+    color: #17365D;
+    font-size: 46px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.purchase-hero-content h1 span {
+    color: #477fc2;
+}
+
+.purchase-hero-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* Introduction Section */
+
+.purchase-intro-section {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.purchase-intro-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(23, 54, 93, 0.10);
+}
+
+.purchase-intro-content > span {
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.purchase-intro-content h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 15px 0 20px;
+}
+
+.purchase-intro-content p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* Things to Consider Section */
+
+.purchase-features-section {
+    background: #f5f8fc;
+    padding: 80px 0;
+}
+
+.purchase-features-section .section-heading {
+    margin-bottom: 45px;
+}
+
+.purchase-features-section .section-heading span {
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.purchase-features-section .section-heading h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.purchase-features-section .section-heading p {
+    color: #777;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+
+/* Feature Cards */
+
+.purchase-feature-card {
+    height: 100%;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e3eaf2;
+    box-shadow: 0 4px 18px rgba(23, 54, 93, 0.05);
+    transition: all 0.3s ease;
+}
+
+.purchase-feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(23, 54, 93, 0.12);
+    border-color: #477fc2;
+}
+
+
+/* Feature Icons */
+
+.purchase-feature-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf3fa;
+    color: #17365D;
+    font-size: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.purchase-feature-card:hover .purchase-feature-icon {
+    background: #17365D;
+    color: #fff;
+}
+
+
+/* Feature Text */
+
+.purchase-feature-card h4 {
+    color: #17365D;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.purchase-feature-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* Guidance CTA Section */
+
+.purchase-guidance-section {
+    background: #17365D;
+    padding: 65px 20px;
+    margin: 0 30px;
+    border-radius: 12px;
+}
+
+.purchase-guidance-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.purchase-guidance-content h2 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.purchase-guidance-content p {
+    color: #d2deed;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.purchase-guidance-btn {
+    display: inline-block;
+    background: #fff;
+    color: #17365D;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.purchase-guidance-btn i {
+    margin-left: 8px;
+}
+
+.purchase-guidance-btn:hover {
+    background: #477fc2;
+    color: #fff;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 767px) {
+
+    .purchase-hero-section {
+        padding: 55px 15px;
+    }
+
+    .purchase-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .purchase-intro-section {
+        padding: 50px 15px;
+    }
+
+    .purchase-intro-image img {
+        height: 260px;
+    }
+
+    .purchase-intro-content h2 {
+        font-size: 26px;
+    }
+
+    .purchase-features-section {
+        padding: 55px 15px;
+    }
+
+    .purchase-features-section .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .purchase-feature-card {
+        padding: 25px;
+    }
+
+    .purchase-guidance-section {
+        padding: 50px 15px;
+    }
+
+    .purchase-guidance-content h2 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* =====================================
+   HOME REFINANCE PAGE
+===================================== */
+
+/* Hero Section */
+
+.refinance-hero-section {
+    background: #f5f8fc;
+    padding: 85px 0;
+    text-align: center;
+}
+
+.refinance-hero-content {
+    max-width: 850px;
+    margin: auto;
+}
+
+.refinance-tag {
+    display: inline-block;
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 18px;
+}
+
+.refinance-hero-content h1 {
+    color: #17365D;
+    font-size: 44px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.refinance-hero-content h1 span {
+    color: #477fc2;
+}
+
+.refinance-hero-content p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 680px;
+    margin: 0 auto 30px;
+}
+
+
+/* Introduction Section */
+
+.refinance-intro-section {
+    padding: 80px 0;
+    background: #fff;
+}
+
+.refinance-intro-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(23, 54, 93, 0.10);
+}
+
+.refinance-intro-content > span {
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.refinance-intro-content h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 15px 0 20px;
+}
+
+.refinance-intro-content p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* Benefits Section */
+
+.refinance-benefits-section {
+    background: #f5f8fc;
+    padding: 80px 0;
+}
+
+.refinance-benefits-section .section-heading {
+    margin-bottom: 45px;
+}
+
+.refinance-benefits-section .section-heading span {
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.refinance-benefits-section .section-heading h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.refinance-benefits-section .section-heading p {
+    color: #777;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: auto;
+}
+
+
+/* Benefit Cards */
+
+.refinance-benefit-card {
+    height: 100%;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #e3eaf2;
+    box-shadow: 0 4px 18px rgba(23, 54, 93, 0.05);
+    transition: all 0.3s ease;
+}
+
+.refinance-benefit-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(23, 54, 93, 0.12);
+    border-color: #477fc2;
+}
+
+
+/* Benefit Icons */
+
+.refinance-benefit-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #edf3fa;
+    color: #17365D;
+    font-size: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.refinance-benefit-card:hover .refinance-benefit-icon {
+    background: #17365D;
+    color: #fff;
+}
+
+
+/* Benefit Text */
+
+.refinance-benefit-card h4 {
+    color: #17365D;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.refinance-benefit-card p {
+    color: #777;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* Consultation CTA Section */
+
+.refinance-cta-section {
+    background: #17365D;
+    padding: 65px 20px;
+    margin: 0 30px;
+    border-radius: 12px;
+}
+
+.refinance-cta-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.refinance-cta-content h2 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.refinance-cta-content p {
+    color: #d2deed;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.refinance-cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: #17365D;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.refinance-cta-btn i {
+    margin-left: 8px;
+}
+
+.refinance-cta-btn:hover {
+    background: #477fc2;
+    color: #fff;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 767px) {
+
+    .refinance-hero-section {
+        padding: 55px 15px;
+    }
+
+    .refinance-hero-content h1 {
+        font-size: 32px;
+    }
+
+    .refinance-intro-section {
+        padding: 50px 15px;
+    }
+
+    .refinance-intro-image img {
+        height: 260px;
+    }
+
+    .refinance-intro-content h2 {
+        font-size: 26px;
+    }
+
+    .refinance-benefits-section {
+        padding: 55px 15px;
+    }
+
+    .refinance-benefits-section .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .refinance-benefit-card {
+        padding: 25px;
+    }
+
+    .refinance-cta-section {
+        padding: 50px 15px;
+    }
+
+    .refinance-cta-content h2 {
+        font-size: 26px;
+    }
+
+}
+
+/* ================================
+   FIRST-TIME HOME BUYER PAGE
+================================ */
+
+/* Hero Section */
+.buyer-hero-section {
+    background: linear-gradient(135deg, #17365D, #285787);
+    padding: 85px 20px;
+    text-align: center;
+    color: #ffffff;
+    margin: 40px 20px;
+    border-radius: 12px;
+}
+
+.buyer-hero-section h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.buyer-hero-section p {
+    max-width: 720px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e5edf7;
+}
+
+.buyer-hero-btn {
+    background: #ffffff;
+    color: #17365D;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.buyer-hero-btn:hover {
+    background: #477fc2;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+
+/* Introduction Section */
+.buyer-intro-section {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.buyer-intro-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.buyer-intro-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.buyer-intro-content span,
+.buyer-preparation-content span {
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.buyer-intro-content h2,
+.buyer-preparation-content h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 15px 0 20px;
+}
+
+.buyer-intro-content p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* Things to Know Section */
+.buyer-tips-section {
+    padding: 80px 0;
+    background: #f5f8fc;
+}
+
+.buyer-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.buyer-tip-card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(23, 54, 93, 0.07);
+    transition: 0.3s ease;
+}
+
+.buyer-tip-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px rgba(23, 54, 93, 0.12);
+}
+
+.buyer-tip-card i {
+    font-size: 35px;
+    color: #477fc2;
+    margin-bottom: 18px;
+    display: inline-block;
+}
+
+.buyer-tip-card h4 {
+    color: #17365D;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.buyer-tip-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+/* Preparation Section */
+.buyer-preparation-section {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.buyer-preparation-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.buyer-preparation-content ul {
+    padding-left: 20px;
+    margin-top: 20px;
+}
+
+.buyer-preparation-content li {
+    color: #555555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.buyer-preparation-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+
+/* CTA Section */
+.buyer-cta-section {
+    background: #17365D;
+    padding: 65px 20px;
+    text-align: center;
+    color: #ffffff;
+    margin: 0 30px;
+    border-radius: 12px;
+}
+
+.buyer-cta-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.buyer-cta-section p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #e5edf7;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.buyer-cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: #17365D;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.buyer-cta-btn i {
+    margin-left: 8px;
+}
+
+.buyer-cta-btn:hover {
+    background: #477fc2;
+    color: #fff;
+}
+
+
+/* Responsive Design */
+@media (max-width: 991px) {
+
+    .buyer-tips-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .buyer-intro-wrapper,
+    .buyer-preparation-wrapper {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .buyer-hero-section {
+        padding: 65px 20px;
+    }
+
+    .buyer-hero-section h1 {
+        font-size: 32px;
+    }
+
+    .buyer-intro-wrapper,
+    .buyer-preparation-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .buyer-intro-image img,
+    .buyer-preparation-image img {
+        height: 280px;
+    }
+
+    .buyer-tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buyer-intro-content h2,
+    .buyer-preparation-content h2,
+    .buyer-cta-section h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+/* ================================
+   INVESTMENT PROPERTY PAGE
+================================ */
+
+/* Hero Section */
+.investment-hero-section {
+    background: linear-gradient(135deg, #17365D, #285787);
+    padding: 85px 20px;
+    text-align: center;
+    color: #ffffff;
+    margin: 40px 20px;
+    border-radius: 12px;
+}
+
+.investment-hero-section h1 {
+    max-width: 850px;
+    margin: 0 auto 20px;
+    font-size: 42px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.investment-hero-section p {
+    max-width: 720px;
+    margin: 0 auto 30px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e5edf7;
+}
+
+/* Introduction Section */
+.investment-intro-section {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.investment-intro-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.investment-intro-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.investment-intro-content span {
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.investment-intro-content h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 15px 0 20px;
+}
+
+.investment-intro-content p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* Important Factors Section */
+.investment-factors-section {
+    padding: 80px 0;
+    background: #f5f8fc;
+}
+
+.investment-factors-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.investment-factor-card {
+    background: #ffffff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(23, 54, 93, 0.07);
+    transition: 0.3s ease;
+}
+
+.investment-factor-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px rgba(23, 54, 93, 0.12);
+}
+
+.investment-factor-card i {
+    display: inline-block;
+    font-size: 35px;
+    color: #477fc2;
+    margin-bottom: 18px;
+}
+
+.investment-factor-card h4 {
+    color: #17365D;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.investment-factor-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* CTA Section */
+.investment-cta-section {
+    background: #17365D;
+    padding: 65px 20px;
+    text-align: center;
+    color: #ffffff;
+    margin: 0 30px;
+    border-radius: 12px;
+}
+
+.investment-cta-section h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.investment-cta-section p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: #e5edf7;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.investment-cta-btn {
+    display: inline-block;
+    background: #fff;
+    color: #17365D;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.investment-cta-btn i {
+    margin-left: 8px;
+}
+
+.investment-cta-btn:hover {
+    background: #477fc2;
+    color: #fff;
+}
+
+
+/* Responsive Design */
+@media (max-width: 991px) {
+
+    .investment-factors-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .investment-hero-section {
+        padding: 65px 20px;
+    }
+
+    .investment-hero-section h1 {
+        font-size: 32px;
+    }
+
+    .investment-intro-wrapper,
+    .investment-planning-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .investment-intro-wrapper,
+    .investment-planning-wrapper {
+        gap: 30px;
+    }
+
+    .investment-intro-image img,
+    .investment-planning-image img {
+        height: 280px;
+    }
+
+    .investment-factors-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .investment-intro-content h2,
+     h2,
+    .investment-cta-section h2 {
+        font-size: 27px;
+    }
+
+}
+
+
+
+/* ================================
+   CONSULTATION PAGE
+================================ */
+
+/* Main Consultation Section */
+.consultation-section {
+    padding: 80px 0;
+    background: #f5f8fc;
+}
+
+.consultation-wrapper {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+
+/* Left Information */
+.consultation-info {
+    padding: 20px 0;
+}
+
+.consultation-info > span {
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.consultation-info h2 {
+    color: #17365D;
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 15px 0 20px;
+}
+
+.consultation-info > p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+
+/* Information Items */
+.consultation-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.consultation-info-item i {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e8f0fa;
+    color: #477fc2;
+    font-size: 22px;
+    border-radius: 10px;
+}
+
+.consultation-info-item h4 {
+    color: #17365D;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.consultation-info-item p {
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+
+/* Consultation Form Box */
+.consultation-form-box {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 14px;
+    box-shadow: 0 5px 25px rgba(23, 54, 93, 0.08);
+}
+
+.consultation-form-box h3 {
+    color: #17365D;
+    font-size: 25px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.consultation-form-box > p {
+    color: #777777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+
+/* Form Labels */
+.consultation-form-box .form-label {
+    color: #17365D;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+
+/* Form Inputs */
+.consultation-form-box .form-control,
+.consultation-form-box .form-select {
+    min-height: 46px;
+    padding: 10px 13px;
+    border: 1px solid #dce3ec;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #333333;
+    box-shadow: none;
+    transition: 0.3s ease;
+}
+
+.consultation-form-box textarea.form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.consultation-form-box .form-control:focus,
+.consultation-form-box .form-select:focus {
+    border-color: #477fc2;
+    box-shadow: 0 0 0 3px rgba(71, 127, 194, 0.12);
+}
+
+
+/* Submit Button */
+.consultation-submit-btn {
+    width: 100%;
+    background: #17365D;
+    color: #ffffff;
+    padding: 13px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.consultation-submit-btn i {
+    margin-left: 8px;
+}
+
+.consultation-submit-btn:hover {
+    background: #477fc2;
+    color: #ffffff;
+}
+
+
+/* Responsive Design */
+@media (max-width: 991px) {
+
+    .consultation-wrapper {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .consultation-info {
+        padding: 0;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .consultation-hero-section {
+        padding: 60px 20px;
+    }
+
+    .consultation-hero-section h1 {
+        font-size: 31px;
+    }
+
+    .consultation-info h2 {
+        font-size: 28px;
+    }
+
+    .consultation-form-box {
+        padding: 25px 20px;
+    }
+
+    .consultation-form-box h3 {
+        font-size: 22px;
+    }
+
+}
+
+
+/* ================================
+   ABOUT US PAGE
+================================ */
+
+/* Introduction Section */
+.about-intro-section {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.about-intro-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-intro-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-intro-content span,
+.about-why-content span {
+    color: #477fc2;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.about-intro-content h2,
+.about-why-content h2 {
+    color: #17365D;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin: 15px 0 20px;
+}
+
+.about-intro-content p,
+.about-why-content p {
+    color: #666666;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* Mission and Vision Section */
+.about-purpose-section {
+    padding: 80px 0;
+    background: #f5f8fc;
+}
+
+.about-purpose-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 900px;
+    margin: 45px auto 0;
+}
+
+.about-purpose-card {
+    background: #ffffff;
+    padding: 40px 30px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(23, 54, 93, 0.07);
+    transition: 0.3s ease;
+}
+
+.about-purpose-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px rgba(23, 54, 93, 0.12);
+}
+
+.about-purpose-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    background: #e8f0fa;
+    color: #477fc2;
+    border-radius: 50%;
+}
+
+.about-purpose-icon i {
+    font-size: 28px;
+}
+
+.about-purpose-card h3 {
+    color: #17365D;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.about-purpose-card p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+
+/* Services Section */
+.about-services-section {
+    padding: 80px 0;
+    background: #ffffff;
+}
+
+.about-services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.about-service-card {
+    padding: 30px 20px;
+    background: #ffffff;
+    border: 1px solid #e6ebf2;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.about-service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 25px rgba(23, 54, 93, 0.10);
+    border-color: #477fc2;
+}
+
+.about-service-card i {
+    display: inline-block;
+    font-size: 35px;
+    color: #477fc2;
+    margin-bottom: 18px;
+}
+
+.about-service-card h4 {
+    color: #17365D;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.about-service-card p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+
+
+/* Responsive Design */
+@media (max-width: 991px) {
+
+    .about-services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-intro-wrapper,
+    .about-why-wrapper {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .about-hero-section {
+        padding: 60px 20px;
+    }
+
+    .about-hero-section h1 {
+        font-size: 32px;
+    }
+
+    .about-intro-wrapper,
+    .about-why-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .about-intro-image img,
+    .about-why-image img {
+        height: 280px;
+    }
+
+    .about-purpose-grid,
+    .about-services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-intro-content h2,
+    .about-why-content h2,
+    .about-cta-section h2 {
+        font-size: 27px;
+    }
+
+}
+
